@@ -1,0 +1,11 @@
+@"
+venv/
+__pycache__/
+node_modules/
+dist/
+dataset/
+backend/runs/*
+!backend/runs/pothole/
+backend/*.jpg
+backend/yolov8n.pt
+"@ | Set-Content .gitignore
