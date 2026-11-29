@@ -1,4 +1,7 @@
 fastapi
-uvicorn[standard]
+uvicorn
 python-multipart
-ultralytics
+onnxruntime
+opencv-python-headless
+numpy
+pillow

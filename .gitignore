@@ -1,4 +1,4 @@
-@"
+
 venv/
 __pycache__/
 node_modules/
@@ -8,4 +8,3 @@ backend/runs/*
 !backend/runs/pothole/
 backend/*.jpg
 backend/yolov8n.pt
-"@ | Set-Content .gitignore
