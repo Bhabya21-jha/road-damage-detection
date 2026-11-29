@@ -1,5 +1,8 @@
 # Road Damage Detection
 
+**Live Demo:** https://frontend-alpha-seven-90.vercel.app
+(The first request may take a minute because the free server sleeps when idle.)
+
 A web app that detects potholes in road images and estimates their severity.
 
 ## Features
@@ -9,9 +12,9 @@ A web app that detects potholes in road images and estimates their severity.
 - Sound and voice alerts
 
 ## Tech Stack
-React, FastAPI, Python, Ultralytics YOLOv8, PyTorch, OpenCV
+React, FastAPI, Python, Ultralytics YOLOv8, PyTorch (training), ONNX Runtime (deployment), OpenCV, Vercel, Render
 
-## Results (test set: 92 images, 251 potholes)
+## Results (PyTorch model, test set: 92 images, 251 potholes)
 | Precision | Recall | mAP@50 | mAP@50-95 |
 |-----------|--------|--------|-----------|
 | 93.7% | 80.1% | 87.3% | 47.8% |
