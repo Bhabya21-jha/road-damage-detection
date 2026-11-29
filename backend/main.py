@@ -14,7 +14,7 @@ app = FastAPI()
 # Allow the React app to access this backend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["http://localhost:5173", "https://frontend-alpha-seven-90.vercel.app"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
